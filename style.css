@@ -12,17 +12,29 @@ body {
   justify-content: center;
   flex-direction: column;
   min-height: 100vh;
+  padding: 20px;
 }
 
 h2 {
-  font-style: normal;
   font-weight: 400;
   font-size: 32px;
-  line-height: 38px;
   color: #fff;
   text-align: center;
-  margin-top: 126px;
-  margin-bottom: 26px;
+  margin-top: 50px;
+  margin-bottom: 40px;
+}
+
+.img-logo {
+  max-width: 200px;
+  margin-bottom: 20px;
+}
+
+.input-container {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-bottom: 40px;
 }
 
 input {
@@ -30,37 +42,74 @@ input {
   border: 1px solid rgba(255, 255, 255, 0.2);
   border-radius: 14px;
   height: 74px;
-  width: 342px;
-  padding-left: 20px;
+  width: 150px;
+  padding-left: 15px;
   font-weight: 500;
-  font-size: 40px;
-  line-height: 47px;
+  font-size: 28px;
   color: #ffffff;
-  opacity: 0.7;
-}
-
-.input-min {
-  margin-right: 62px;
+  opacity: 0.8;
 }
 
 button {
   background: #ff0000;
   border-radius: 10px;
-  width: 342px;
-  height: 72px;
-  font-size: 36px;
+  width: 200px;
+  height: 60px;
+  font-size: 28px;
   color: #fff;
   font-weight: 700;
-  margin-top: 80px;
-  margin-left: 20px;
   border: none;
   cursor: pointer;
+  transition: all 0.3s ease;
 }
 
 button:hover {
   opacity: 0.9;
+  transform: scale(1.05);
 }
 
 button:active {
   opacity: 0.8;
+  transform: scale(0.98);
+}
+
+.result-number {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: rgba(255, 0, 0, 0.9);
+  color: #fff;
+  font-size: 32px;
+  font-weight: 700;
+  padding: 20px 40px;
+  border-radius: 20px;
+  text-align: center;
+  opacity: 0;
+  transition: opacity 0.5s ease, transform 0.5s ease;
+  z-index: 100;
+}
+
+@media (max-width: 480px) {
+  input {
+    width: 120px;
+    height: 60px;
+    font-size: 22px;
+  }
+
+  .button-box {
+    width: 160px;
+    height: 50px;
+    font-size: 20px;
+  }
+
+  h2 {
+    font-size: 24px;
+    margin-bottom: 30px;
+  }
+
+  .img-logo {
+    max-width: 150px;
+    margin-bottom: 15px;
+  }
 }
